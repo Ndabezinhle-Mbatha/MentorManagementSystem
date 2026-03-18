@@ -4,7 +4,7 @@ A **C# Windows Forms** desktop application built for managing student-mentor all
 
 ---
 
-## 📋 Overview
+## Overview
 
 The Mentor Management System streamlines the process of connecting students with mentors. It supports three user roles — **Admin**, **Mentor**, and **Student** — each with their own dashboard and functionality.
 
@@ -12,7 +12,7 @@ The Mentor Management System streamlines the process of connecting students with
 
 ---
 
-## ✨ Features
+##  Features
 
 ### 🔐 Login & Sign Up
 - Secure login system with role selection (Admin, Mentor, Student)
@@ -127,13 +127,13 @@ MentorManagementSystem/
 
 ---
 
-## 👤 Author
+## Author
 
 **Ndabezinhle Mbatha**
 University of KwaZulu-Natal
 
 ---
 
-## 📄 License
+##License
 
 This project is open source and available under the [MIT License](LICENSE).
