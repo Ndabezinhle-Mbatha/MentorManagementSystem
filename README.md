@@ -129,6 +129,7 @@ MentorManagementSystem/
 
 👥 Contributors
 All contributors are students at the University of KwaZulu-Natal (UKZN)
+
 #Name
 1. Ndabezinhle Mbatha
 2. Khethukuthula Fortune Mnyandu
