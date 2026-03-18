@@ -105,7 +105,7 @@ MentorManagementSystem/
 
 ---
 
-## 🚀 Getting Started
+##  Getting Started
 
 ### Prerequisites
 - Windows OS
@@ -127,10 +127,15 @@ MentorManagementSystem/
 
 ---
 
-## Author
-
-**Ndabezinhle Mbatha**
-University of KwaZulu-Natal
+👥 Contributors
+All contributors are students at the University of KwaZulu-Natal (UKZN)
+#Name
+1. Ndabezinhle Mbatha
+2. Khethukuthula Fortune Mnyandu
+3. Kwanele Mthimkhulu
+4. Anele Zamabomvu Ngubane
+5. Msizi Mzomuhle Shamase
+6. Khethelo Siyanda Zondi
 
 ---
 
