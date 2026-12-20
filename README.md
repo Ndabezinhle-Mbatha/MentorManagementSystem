@@ -128,17 +128,83 @@ MentorManagementSystem/
 ---
 
 👥 Contributors
-All contributors are students at the University of KwaZulu-Natal (UKZN)
 
-#Name
-1. Ndabezinhle Mbatha
-2. Khethukuthula Fortune Mnyandu
-3. Kwanele Mthimkhulu
-4. Anele Zamabomvu Ngubane
-5. Msizi Mzomuhle Shamase
-6. Khethelo Siyanda Zondi
+## 👥 Development Team & Contributions
+
+This project was collaboratively developed by a six-member
+team of Computer Science students at the University of
+KwaZulu-Natal (UKZN).
+
+### Team Members
+
+| Name | Area of Responsibility |
+|---|---|
+| Ndabezinhle Mbatha | Project Coordination & System Integration |
+| Khethukuthula Fortune Mnyandu | Database Design & Data Management |
+| Kwanele Mthimkhulu | Administrator Dashboard & Mentor Allocation |
+| Anele Zamabomvu Ngubane | Testing, Validation & Documentation |
+| Msizi Mzomuhle Shamase | System Architecture & User Authentication |
+| Khethelo Siyanda Zondi | Mentor & Student Dashboard Development |
+
+### Individual Contributions
+
+#### Ndabezinhle Mbatha
+- Project coordination and planning.
+- Integration of application components.
+- Management of the overall application workflow.
+
+#### Khethukuthula Fortune Mnyandu
+- Database design and entity relationships.
+- Structured dataset management.
+- Student and mentor record management.
+- Integration of data management functionality with Windows Forms.
+
+#### Kwanele Mthimkhulu
+- Administrator dashboard development.
+- Student-to-mentor allocation functionality.
+- Record searching and deletion.
+- Allocation status management.
+
+#### Anele Zamabomvu Ngubane
+- Functional testing and validation.
+- Identification of application errors.
+- Project documentation and report editing.
+
+#### Msizi Mzomuhle Shamase
+- System architecture and UML modelling.
+- Login and registration functionality.
+- Role-based application navigation and authentication.
+
+#### Khethelo Siyanda Zondi
+- Mentor and student dashboard development.
+- User profile management.
+- Display of student-mentor allocation details.
+- Personal information and password update functionality.
+
+### Collaboration
+
+The project was developed through a collaborative academic
+development process, with team members responsible for
+different components of the system and working together
+towards a functional desktop application.
 
 ---
+
+
+## 🔮 Future Improvements
+
+- Strengthen password storage and authentication mechanisms.
+- Enhance role-based access control.
+- Improve input validation and exception handling.
+- Introduce automated unit and integration testing.
+- Implement automated student-mentor matching.
+- Add notifications for new mentor allocations.
+- Introduce reporting and data visualisation dashboards.
+- Improve database backup and recovery mechanisms.
+- Develop a web-based version for remote accessibility.
+
+---
+
 
 ##License
 
